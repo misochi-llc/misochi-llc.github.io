@@ -11,6 +11,8 @@ morning-report/privacy/index.html  → /morning-report/privacy
 morning-report/terms/index.html    → /morning-report/terms
 morning-report/support/index.html  → /morning-report/support
 flipbit/index.html                 → /flipbit                   app page
+flipbit/privacy/index.html         → /flipbit/privacy
+flipbit/terms/index.html           → /flipbit/terms
 flipbit/support/index.html         → /flipbit/support
 style.css                          → shared styles
 ```
