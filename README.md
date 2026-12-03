@@ -10,6 +10,8 @@ morning-report/index.html          → /morning-report            app page
 morning-report/privacy/index.html  → /morning-report/privacy
 morning-report/terms/index.html    → /morning-report/terms
 morning-report/support/index.html  → /morning-report/support
+flipbit/index.html                 → /flipbit                   app page
+flipbit/support/index.html         → /flipbit/support
 style.css                          → shared styles
 ```
 
