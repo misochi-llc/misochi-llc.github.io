@@ -22,7 +22,8 @@ style.css                          → shared styles
 1. Create `<app-slug>/index.html`, plus `privacy/`, `terms/`, and `support/`
    under it as the app needs them. Copy Morning Report's pages as a starting
    point and update the nav links.
-2. Add a `<li class="card">` for it to the `.products` list in `index.html`.
+2. Add a `<li class="card">` for it at the top of the `.products` list in
+   `index.html`. Apps are listed newest first.
 
 ### Old URLs
 

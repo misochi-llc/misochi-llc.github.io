@@ -103,6 +103,14 @@ hr {
 .products h3 { margin-top: 0; }
 .products h3 a { text-decoration: none; }
 
+/* The whole tile is the link: the title's link stretches over the card, so
+   screen readers still hear one link named after the app. */
+.products li { position: relative; transition: border-color 0.15s; }
+.products h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
+.products li:hover, .products li:focus-within { border-color: var(--amber); }
+.products h3 a:focus-visible { outline: none; }
+.products li:has(a:focus-visible) { outline: 2px solid var(--amber); outline-offset: 3px; }
+
 nav.site {
   display: flex;
   gap: 1.5rem;
