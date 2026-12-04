@@ -10,6 +10,10 @@ morning-report/index.html          → /morning-report            app page
 morning-report/privacy/index.html  → /morning-report/privacy
 morning-report/terms/index.html    → /morning-report/terms
 morning-report/support/index.html  → /morning-report/support
+flipbit/index.html                 → /flipbit                   app page
+flipbit/privacy/index.html         → /flipbit/privacy
+flipbit/terms/index.html           → /flipbit/terms
+flipbit/support/index.html         → /flipbit/support
 style.css                          → shared styles
 ```
 
@@ -18,7 +22,8 @@ style.css                          → shared styles
 1. Create `<app-slug>/index.html`, plus `privacy/`, `terms/`, and `support/`
    under it as the app needs them. Copy Morning Report's pages as a starting
    point and update the nav links.
-2. Add a `<li class="card">` for it to the `.products` list in `index.html`.
+2. Add a `<li class="card">` for it at the top of the `.products` list in
+   `index.html`. Apps are listed newest first.
 
 ### Old URLs
 
