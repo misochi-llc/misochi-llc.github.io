@@ -109,6 +109,8 @@ hr {
 .products h3 a::after { content: ""; position: absolute; inset: 0; border-radius: 14px; }
 .products li:hover, .products li:focus-within { border-color: var(--amber); }
 .products h3 a:focus-visible { outline: none; }
+/* Other links in a tile sit above the stretched title link. */
+.products .meta a { position: relative; z-index: 1; }
 .products li:has(a:focus-visible) { outline: 2px solid var(--amber); outline-offset: 3px; }
 
 nav.site {
